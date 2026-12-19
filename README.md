@@ -1,5 +1,5 @@
 # Wealth Planner
-**Project 2 — Personal Finance & Wealth Planner**
+**Project — Personal Finance & Wealth Planner**
 
 A Python application for modeling household cash flow and long-term net worth. Built with Streamlit, SQLite and Plotly, with optional OpenAI transaction classification.
 
